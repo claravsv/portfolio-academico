@@ -9,14 +9,14 @@ Ambientes Computacionais e
 
 
                        Autores:
-     Brenda Gomes Vilaronga da Silva - 12725146807
-          Enzo Maia Guerreiro - 12723129982
+     Brenda Gomes Vilaronga da Silva - [matrícula omitida]
+          Enzo Maia Guerreiro - [matrícula omitida]
 
-        Maria Clara Oliveira Silva - 12725142293
-      Rebeca Florêncio de Carvalho - 12725137702
+        Maria Clara Oliveira Silva - [matrícula omitida]
+      Rebeca Florêncio de Carvalho - [matrícula omitida]
 
-               Wu Jia Ling - 12725152509
-Yan Jefferson Mendes Negreiros dos Santos - 12725138807
+               Wu Jia Ling - [matrícula omitida]
+Yan Jefferson Mendes Negreiros dos Santos - [matrícula omitida]
 
 
 
