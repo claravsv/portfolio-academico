@@ -18,10 +18,22 @@ Projeto acadêmico que demonstra um fluxo automatizado de atendimento usando for
 - Google Workspace / Gmail
 - OpenAI API / AI Agent
 
-## Arquivos
+## Materiais e demonstração
 
-- `docs/relatorio-atendimento-automatico-a3.md`: relatório acadêmico completo em versão textual revisada, derivada do documento enviado.
+- [Workflow no n8n](https://trabalhoa3uni.app.n8n.cloud/workflow/pcNVmOOTg8MSSx1y?projectId=AjCutowgZSYvvc9g)
+- [Formulário Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSfHSSQoP_KDtqTHPLpFEk6rYhAoH2ndS9jPFzA-jaOlFxSbLg/viewform?usp=publish-editor)
+- [Planilha Google Sheets — material 1](https://docs.google.com/spreadsheets/d/1AAnSiohyODoTOv03HdPtFnT8A9np1nodzFam3quabdA/edit?usp=sharing)
+- [Planilha Google Sheets — material 2](https://docs.google.com/spreadsheets/d/1uDaI-lxEH7UyHKuuSE2jbyI95uSJj3pIF1Gl95ZDAWs/edit?usp=sharing)
 
-## Limites do material publicado
+Os links levam a serviços externos e continuam sujeitos às permissões definidas nas respectivas contas. A disponibilidade atual do workflow e dos documentos não é garantida por este repositório. Antes de manter planilhas acessíveis por link público, confirme que elas não exibem dados pessoais, respostas reais ou informações confidenciais.
 
-O arquivo de exportação do fluxo n8n não estava entre os arquivos disponíveis para revisão. Por isso, esta publicação documenta a arquitetura descrita no relatório, sem afirmar que o workflow executável foi incluído.
+## Documentação técnica
+
+- [Descrição da arquitetura e do funcionamento do workflow](docs/arquitetura-workflow.md)
+- [Relatório acadêmico — versão textual revisada](docs/relatorio-atendimento-automatico-a3.md)
+
+## Limites e disponibilidade do código
+
+O workflow foi desenvolvido no n8n, mas o arquivo de exportação JSON não está disponível para publicação. O endereço acima é um link para a interface do n8n, não uma cópia do código-fonte. Por isso, este repositório documenta o funcionamento descrito no relatório acadêmico, sem apresentar uma implementação reconstruída como se fosse o fluxo original.
+
+O acesso ao workflow pode depender da disponibilidade da conta e do plano do serviço utilizado durante o desenvolvimento.
