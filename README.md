@@ -1,28 +1,37 @@
 # Portfólio acadêmico
 
-Repositório público para reunir projetos acadêmicos e estudos práticos em desenvolvimento de software, banco de dados, automação e tecnologia.
+Repositório público para reunir projetos acadêmicos e estudos práticos em banco de dados, desenvolvimento de sistemas, inteligência artificial, lógica e redes de computadores.
 
 ## Projetos
 
-### 1. MedFlow — Gestão de Clínica Médica
+### 1. MedFlow — Gestão de clínica médica
+Modelagem relacional e documentação de uma solução de gestão de pacientes, triagem e atendimento, com MySQL e aplicação web descrita em Python/Streamlit.
 
-Projeto de modelagem e implementação de banco de dados relacional para apoiar o cadastro de pacientes, especialidades médicas, médicos, triagem e atendimento.
+- [Documentação do projeto](medflow/README.md)
+- [Script SQL](medflow/banco-de-dados/schema.sql)
+- [Relatório técnico — versão textual revisada](medflow/docs/relatorio-tecnico-medflow.md)
 
-- **Tecnologia:** MySQL
-- **Conteúdo:** [Esquema SQL](medflow/banco-de-dados/schema.sql)
-- **Banco definido no script:** `usuport_db`
+### 2. Atendimento Automático A3 — Agentes de IA
+Automação de atendimento com n8n, Google Forms/Sheets, roteamento por categoria, agente de IA e envio de respostas por Gmail.
 
-### 2. Atendimento Automático A3
+- [Documentação do projeto](atendimento-automatico-a3/README.md)
+- [Relatório acadêmico — versão textual revisada](atendimento-automatico-a3/docs/relatorio-atendimento-automatico-a3.md)
 
-Projeto de automação de atendimento com n8n e recursos de inteligência artificial. O fluxo organiza solicitações, classifica por área (Suporte, Financeiro ou Comercial), apoia a geração de respostas e registra os atendimentos.
+### 3. Sistema Especialista Multidomínio — Prolog
+Sistema baseado em regras para demonstrações em três domínios: computadores, psicologia e veterinária.
 
-- **Tecnologias e serviços:** n8n, Google Forms, Google Sheets, Gmail, OpenAI Chat Model e APIs.
-- **Documentação:** [Visão geral do projeto](atendimento-automatico-a3/README.md)
+- [Documentação do projeto](sistema-especialista-prolog/README.md)
+- [Código Prolog](sistema-especialista-prolog/src/sistema_especialista.pl)
+- [Relatório da atividade — versão textual revisada](sistema-especialista-prolog/docs/relatorio-sistema-especialista-prolog.md)
 
-## Em atualização
+### 4. Ambientes Computacionais e Conectividade
+Relatório de uma topologia multissegmentada com roteadores, switches, servidores, estações de trabalho e dispositivos IoT.
 
-Outros trabalhos acadêmicos serão adicionados após a inclusão e revisão dos respectivos materiais de origem.
+- [Documentação do projeto](ambientes-computacionais-conectividade/README.md)
+- [Relatório acadêmico — versão textual revisada](ambientes-computacionais-conectividade/docs/relatorio-ambientes-computacionais-e-conectividade.md)
 
-## Sobre este repositório
+## Privacidade e integridade dos materiais
 
-Os materiais são organizados por projeto. Credenciais, tokens, dados pessoais e links privados não devem ser publicados.
+Os relatórios publicados foram convertidos para Markdown e tiveram números de matrícula removidos para evitar expor identificadores pessoais de integrantes do grupo. O conteúdo textual e a autoria acadêmica foram preservados. O script SQL de MedFlow foi mantido exatamente como aprovado; a diferença entre o nome do banco no relatório (`medflow_db`) e no script (`usuport_db`) está documentada no README do projeto.
+
+Os arquivos executáveis de workflow n8n e de topologia de rede não estavam disponíveis entre os materiais revisados; por isso, o repositório publica os relatórios e a documentação efetivamente disponíveis, sem afirmar que esses arquivos-fonte foram incluídos.
