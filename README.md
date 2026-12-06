@@ -1,40 +1,49 @@
 # Portfólio acadêmico
 
-Repositório público para reunir projetos acadêmicos e estudos práticos em banco de dados, desenvolvimento de sistemas, inteligência artificial, lógica e redes de computadores.
+Projetos acadêmicos e estudos práticos em **banco de dados, automação com inteligência artificial, programação lógica e infraestrutura de redes**. Este repositório reúne documentação, relatórios e os arquivos de código-fonte que estão disponíveis para consulta.
 
-## Projetos
+[![SQL](https://img.shields.io/badge/SQL-MySQL-4479A1?logo=mysql&logoColor=white)](https://github.com/claravsv/portfolio-academico)
+[![Prolog](https://img.shields.io/badge/Prolog-programa%C3%A7%C3%A3o%20l%C3%B3gica-8A2BE2)](https://github.com/claravsv/portfolio-academico)
+[![Status](https://img.shields.io/badge/status-portf%C3%B3lio%20acad%C3%AAmico-informational)](https://github.com/claravsv/portfolio-academico)
+
+## Projetos em destaque
 
 ### 1. MedFlow — Gestão de clínica médica
-Modelagem relacional e documentação de uma solução de gestão de pacientes, triagem e atendimento, com MySQL e aplicação web descrita em Python/Streamlit.
+Modelagem relacional para gestão de pacientes, especialidades médicas, triagem e atendimentos, com script SQL para MySQL.
 
+- **Tecnologias:** MySQL, SQL; Python/Streamlit são descritos no relatório como tecnologias da aplicação.
 - [Documentação do projeto](medflow/README.md)
 - [Script SQL](medflow/banco-de-dados/schema.sql)
-- [Relatório técnico — versão textual revisada](medflow/docs/relatorio-tecnico-medflow.md)
+- [Relatório técnico](medflow/docs/relatorio-tecnico-medflow.md)
 
 ### 2. Atendimento Automático A3 — Agentes de IA
-Automação de atendimento com n8n, Google Forms/Sheets, roteamento por categoria, agente de IA e envio de respostas por Gmail.
+Protótipo de automação de atendimento que integra formulário, planilhas, roteamento por categoria, agente de IA e envio de respostas por e-mail.
 
-- [Documentação do projeto e materiais externos](atendimento-automatico-a3/README.md)
+- **Tecnologias:** n8n, Google Forms, Google Sheets, OpenAI API e Gmail.
+- [Documentação e links de demonstração](atendimento-automatico-a3/README.md)
 - [Arquitetura e funcionamento do workflow](atendimento-automatico-a3/docs/arquitetura-workflow.md)
-- [Relatório acadêmico — versão textual revisada](atendimento-automatico-a3/docs/relatorio-atendimento-automatico-a3.md)
+- [Relatório acadêmico](atendimento-automatico-a3/docs/relatorio-atendimento-automatico-a3.md)
 
 ### 3. Sistema Especialista Multidomínio — Prolog
-Sistema baseado em regras para demonstrações em três domínios: computadores, psicologia e veterinária.
+Sistema baseado em regras para demonstrações nos domínios de computadores, psicologia e veterinária.
 
+- **Tecnologia:** Prolog.
 - [Documentação do projeto](sistema-especialista-prolog/README.md)
-- [Código Prolog](sistema-especialista-prolog/src/sistema_especialista.pl)
-- [Relatório da atividade — versão textual revisada](sistema-especialista-prolog/docs/relatorio-sistema-especialista-prolog.md)
+- [Código-fonte Prolog](sistema-especialista-prolog/src/sistema_especialista.pl)
+- [Relatório da atividade](sistema-especialista-prolog/docs/relatorio-sistema-especialista-prolog.md)
 
 ### 4. Ambientes Computacionais e Conectividade
-Relatório de uma topologia multissegmentada com roteadores, switches, servidores, estações de trabalho e dispositivos IoT.
+Estudo de uma topologia de rede multissegmentada com roteadores, switches, servidores, estações de trabalho e dispositivos IoT.
 
 - [Documentação do projeto](ambientes-computacionais-conectividade/README.md)
-- [Relatório acadêmico — versão textual revisada](ambientes-computacionais-conectividade/docs/relatorio-ambientes-computacionais-e-conectividade.md)
+- [Relatório acadêmico](ambientes-computacionais-conectividade/docs/relatorio-ambientes-computacionais-e-conectividade.md)
 
-## Privacidade e integridade dos materiais
+## Sobre os materiais
 
-Os relatórios publicados foram convertidos para Markdown e tiveram números de matrícula removidos para evitar expor identificadores pessoais de integrantes do grupo. O conteúdo textual e a autoria acadêmica foram preservados. O script SQL de MedFlow foi mantido exatamente como aprovado; a diferença entre o nome do banco no relatório (`medflow_db`) e no script (`usuport_db`) está documentada no README do projeto.
+Os arquivos publicados correspondem aos materiais disponíveis e revisados. Quando o código executável original não estava disponível — como o JSON de exportação do workflow n8n e o arquivo editável da topologia de rede — foi publicada documentação descritiva, sem apresentar documentação como se fosse código executável.
 
-No Atendimento Automático A3, foram acrescentados os links externos fornecidos para o workflow, formulário e planilhas, além de uma documentação técnica baseada no relatório acadêmico. O arquivo JSON exportado do n8n não está disponível; portanto, o repositório não afirma conter o workflow executável. Links externos continuam sujeitos às permissões e configurações de privacidade das plataformas de origem.
+Os relatórios foram convertidos para Markdown e tiveram números de matrícula removidos para proteger identificadores pessoais. O script SQL do MedFlow foi mantido conforme fornecido; a diferença entre o nome do banco citado no relatório (`medflow_db`) e o definido no script (`usuport_db`) está registrada na documentação do projeto.
 
-O arquivo executável da topologia de rede não estava disponível entre os materiais revisados; por isso, o repositório publica o relatório e a documentação efetivamente disponíveis, sem afirmar que esse arquivo-fonte foi incluído.
+## Contato
+
+Confira os repositórios e projetos públicos no perfil: [@claravsv](https://github.com/claravsv).
