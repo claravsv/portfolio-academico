@@ -5,17 +5,17 @@ Versão textual revisada do relatório enviado. Os números de matrícula dos in
 <PARSED TEXT FOR PAGE: 1 / 9>
  RELATÓRIO DE REGISTRO DE RESULTADOS DE ATIVIDADES PRÁTICAS
 
-Discente: Brenda Gomes Vilaronga da Silva                Matrícula: 12725146807
+Discente: Brenda Gomes Vilaronga da Silva                Matrícula: [matrícula omitida]
 
-Discente: Enzo Maia Guerreiro Pereira                     Matrícula: 12725235706
+Discente: Enzo Maia Guerreiro Pereira                     Matrícula: [matrícula omitida]
 
-Discente: Maria Clara Oliveira Silva                      Matrícula: 12725142293
+Discente: Maria Clara Oliveira Silva                      Matrícula: [matrícula omitida]
 
-Discente: Rebeca Florencio de Carvalho                    Matrícula: 12725137702
+Discente: Rebeca Florencio de Carvalho                    Matrícula: [matrícula omitida]
 
-Discente: Wu Jia Ling                                     Matrícula: 12725152509
+Discente: Wu Jia Ling                                     Matrícula: [matrícula omitida]
 
-Discente: Yan Jefferson Mendes Negreiros dos Santos       Matrícula: 12726137354
+Discente: Yan Jefferson Mendes Negreiros dos Santos       Matrícula: [matrícula omitida]
 
 
 TÍTULO DO EXPERIMENTO:
